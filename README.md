@@ -27,6 +27,6 @@ Welcome to my GitHub profile!
 
 ## Connect With Me
 - LinkedIn: https://www.linkedin.com/in/keshava-t-995202425
-- GitHub: https://github.com/T.Chenna Kesava Reddy 
+- GitHub: https://github.com/T.Chenna-Kesava-Reddy 
 - Website:
-- https://kesava-portfolio.my.canva.site/
+  https://kesava-portfolio.my.canva.site/
